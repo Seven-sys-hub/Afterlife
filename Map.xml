@@ -3,7 +3,7 @@
     <date>2026-12-01 00:00:00Z</date>
     <title>Afterlife Live Map</title>
     <text>Open the live server map in your browser.</text>
-    <link>http://216.245.177.122:26902/api/afmap/view</link>
+    <link>https://afmap.afterlifezombies.workers.dev/view</link>
     <imagerelpath></imagerelpath>
   </entry>
 </news>
